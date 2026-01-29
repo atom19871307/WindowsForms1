@@ -38,5 +38,28 @@ namespace Cloc1
 		{
 			// Ничего не делаем, таймер обновит текст labelTime
 		}
+	
+		private void Form1_Load(object sender, EventArgs e)
+		{
+			// Получаем разрешение экрана
+			int screenWidth = Screen.PrimaryScreen.WorkingArea.Width;
+			int screenHeight = Screen.PrimaryScreen.WorkingArea.Height;
+
+			// Получаем размер формы
+			int formWidth = this.Width;
+			int formHeight = this.Height;
+
+			// Рассчитываем координаты верхнего правого угла
+			int x = screenWidth - formWidth;
+			int y = 0; // Для верхнего края
+
+			// Устанавливаем позицию формы
+			this.Location = new Point(x, y);
+		}
+
+		private void labelTime_Click(object sender, EventArgs e)
+		{
+
+		}
 	}
 }

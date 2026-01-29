@@ -41,12 +41,13 @@
 			// 
 			this.labelTime.AutoSize = true;
 			this.labelTime.Font = new System.Drawing.Font("Microsoft Sans Serif", 25.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(204)));
-			this.labelTime.Location = new System.Drawing.Point(56, 50);
+			this.labelTime.Location = new System.Drawing.Point(82, 29);
 			this.labelTime.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
 			this.labelTime.Name = "labelTime";
 			this.labelTime.Size = new System.Drawing.Size(261, 51);
 			this.labelTime.TabIndex = 0;
 			this.labelTime.Text = "CurrentTime";
+			this.labelTime.Click += new System.EventHandler(this.labelTime_Click);
 			// 
 			// timer
 			// 
@@ -57,7 +58,7 @@
 			// 
 			this.checkBoxShowDate.AutoSize = true;
 			this.checkBoxShowDate.Font = new System.Drawing.Font("Microsoft Sans Serif", 16.2F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(204)));
-			this.checkBoxShowDate.Location = new System.Drawing.Point(65, 136);
+			this.checkBoxShowDate.Location = new System.Drawing.Point(91, 157);
 			this.checkBoxShowDate.Margin = new System.Windows.Forms.Padding(4);
 			this.checkBoxShowDate.Name = "checkBoxShowDate";
 			this.checkBoxShowDate.Size = new System.Drawing.Size(170, 36);
@@ -69,13 +70,18 @@
 			// 
 			this.checkBoxShowWeekday.AutoSize = true;
 			this.checkBoxShowWeekday.Font = new System.Drawing.Font("Microsoft Sans Serif", 16.2F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(204)));
-			this.checkBoxShowWeekday.Location = new System.Drawing.Point(65, 166);
+			this.checkBoxShowWeekday.Location = new System.Drawing.Point(91, 187);
 			this.checkBoxShowWeekday.Name = "checkBoxShowWeekday";
 			this.checkBoxShowWeekday.Size = new System.Drawing.Size(311, 36);
 			this.checkBoxShowWeekday.TabIndex = 2;
 			this.checkBoxShowWeekday.Text = "Show day of the week";
 			this.checkBoxShowWeekday.UseVisualStyleBackColor = true;
 			this.checkBoxShowWeekday.CheckedChanged += new System.EventHandler(this.checkBoxShowWeekday_CheckedChanged);
+			// 
+			// Timer1
+			// 
+			this.Timer1.Enabled = true;
+			this.Timer1.Interval = 1000;
 			// 
 			// MainForm1
 			// 
