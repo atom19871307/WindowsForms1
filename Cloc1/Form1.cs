@@ -26,6 +26,17 @@ namespace Cloc1
 				);
 			if (checkBoxShowDate.Checked)
 				labelTime.Text += $"\n{DateTime.Now.ToString("yyyy.MM.dd")}";
+			// Если checkBoxShowWeekday отмечен, добавляем день недели к тексту labelTime
+			if (checkBoxShowWeekday.Checked)
+			{
+				// Получаем текущую дату и время, и извлекаем из него день недели
+				labelTime.Text += $" {DateTime.Now.DayOfWeek}";
+			}
+		}
+		// Обработчик события CheckedChanged для checkBoxShowWeekday
+		private void checkBoxShowWeekday_CheckedChanged(object sender, EventArgs e)
+		{
+			// Ничего не делаем, таймер обновит текст labelTime
 		}
 	}
 }
